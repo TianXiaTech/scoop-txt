@@ -1,14 +1,14 @@
 {
     "##": "NextAI Translator",
-    "version": "0.6.79",
+    "version": "0.6.80",
     "description": "基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用",
     "license": {
         "identifier": "AGPL-3.0",
         "url": "https://github.com/nextai-translator/nextai-translator?tab=AGPL-3.0-1-ov-file"
     },
     "homepage": "https://github.com/nextai-translator/nextai-translator",
-    "url": "https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.79/NextAI.Translator_0.6.79_x64-setup.exe#/dl.7z",
-    "hash": "6084a688beb52a08a99099636e17794d4f772ef9fda54d6af2d2f1d6caffdca6",
+    "url": "https://github.com/nextai-translator/nextai-translator/releases/download/v0.6.80/NextAI.Translator_0.6.80_x64-setup.exe#/dl.7z",
+    "hash": "b6221791e9bba242ff9ede5432cf7139a58f6ff1afed94346b87d62d00e113cb",
     "shortcuts": [
         [
             "app.exe",
