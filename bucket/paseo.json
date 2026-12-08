@@ -1,11 +1,11 @@
 {
     "##": "Paseo",
-    "version": "0.20.1",
+    "version": "0.20.2",
     "description": "Orchestrate multiple coding agents from desktop and mobile",
     "homepage": "https://github.com/getpaseo/paseo",
     "license": "https://github.com/getpaseo/paseo#License-1-ov-file",
-    "url": "https://github.com/getpaseo/paseo/releases/download/v0.20.1/Paseo-Setup-0.20.1.exe#/dl.7z",
-    "hash": "c115988171e417ff6e8859b14055b2a06b67a200b055807d645ee14b1705ee40",
+    "url": "https://github.com/getpaseo/paseo/releases/download/v0.20.2/Paseo-Setup-0.20.2.exe#/dl.7z",
+    "hash": "46d9e53d794ebf1bb20e634416c51d412aad89ece3cc7222d851c95a7191fc05",
     "pre_install": [
         "Move-Item \"$dir\\`$PLUGINSDIR\\app-64.7z\" $dir -Force",
         "Remove-Item $dir\\* -Exclude app-64.7z -Force -Recurse",
