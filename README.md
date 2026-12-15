@@ -41,6 +41,8 @@ scoop-txt源主要包含国内热门的应用程序，添加scoop-txt源到scoop
 scoop bucket add txt https://github.com/TianXiaTech/scoop-txt.git
 ```
 
+查看可查询的应用列表: [TianXiaTech/scoop-txt](https://scoop.sh/#/apps?q=%22https://github.com/TianXiaTech/scoop-txt%22&o=false)
+
 安装应用:
 
 ``` powershell
