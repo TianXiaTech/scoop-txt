@@ -1,0 +1,39 @@
+{
+    "##": "Smooth",
+    "version": "0.7.2",
+    "description": "适用于 Windows 11 的桌面增强工具，可替换任务栏、开始菜单、Alt+Tab 窗口切换器和快捷设置面板",
+    "homepage": "https://github.com/fursonek/smooth",
+    "license": "GPL-3.0-only",
+    "notes": "运行 smooth --try 可保留系统任务栏并试用 Smooth，运行 smooth --quit 可退出。",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/fursonek/smooth/releases/download/v0.7.2/smooth.exe",
+            "hash": "7e2b1bdf2098604b84ed1573706a169a05842d00cf5a40618e82515b2d23c74c"
+        },
+        "arm64": {
+            "url": "https://github.com/fursonek/smooth/releases/download/v0.7.2/smooth-arm64.exe#/smooth.exe",
+            "hash": "b8b26de7b309ca60e315c46f85b463b884fece59b80cfa0a398edd413011a4f4"
+        }
+    },
+    "bin": "smooth.exe",
+    "shortcuts": [
+        [
+            "smooth.exe",
+            "Smooth"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/fursonek/smooth/releases/download/v$version/smooth.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/fursonek/smooth/releases/download/v$version/smooth-arm64.exe#/smooth.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
